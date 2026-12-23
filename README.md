@@ -18,8 +18,8 @@
 ## 📌 Featured Projects
 | Project | Description | Tech |
 |---|---|---|
-| [Netflix Clone](https://github.com/hellyshahh/Netflix_clone) | UI clone of Netflix's landing page, focused on layout and responsive design | HTML, CSS |
-| [Uber Clone](https://github.com/hellyshahh/Uber_clone) | UI clone of Uber's ride-booking interface | HTML, CSS |
+| [Netflix Clone](https://github.com/jiyaapatell16/netflix_clone) | UI clone of Netflix's landing page, focused on layout and responsive design | HTML, CSS |
+| [Uber Clone](https://github.com/jiyaapatell16/uber_clone)| UI clone of Uber's ride-booking interface | HTML, CSS |
 
 
 ## 🤝 Connect with me
